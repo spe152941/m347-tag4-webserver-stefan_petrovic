@@ -1,0 +1,117 @@
+:root {
+  --grau: #A9AAAE;
+  --weiss: #ffffff;
+  --text: #111111;
+  --gedimmt: #555555;
+  --linie: #00000022;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--weiss);
+  display: flex;
+  flex-direction: column;
+}
+
+.kopfzeile {
+  background: var(--grau);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  flex: 0 0 auto;
+}
+.logo { text-decoration: none; color: var(--text); font-weight: bold; font-size: 20px; }
+.navigation { display: flex; gap: 14px; }
+.navigation a { text-decoration: none; color: var(--text); padding: 6px 4px; }
+.navigation a:hover { text-decoration: underline; }
+
+.inhalt {
+  flex: 1 0 auto;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+.einstieg h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 36px); }
+.text { color: var(--gedimmt); margin: 0 0 16px; }
+
+.kasten {
+  border: 1px solid var(--linie);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 14px 0;
+}
+
+.gitter {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.karte {
+  flex: 1 1 300px;
+  border: 1px solid var(--linie);
+  padding: 10px;
+  background: var(--weiss);
+}
+.karte img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 8px;
+}
+.karte h4 { margin: 0 0 6px; }
+.klein { margin: 0 0 6px; color: var(--gedimmt); }
+.daten { margin: 0 0 8px; padding-left: 18px; }
+
+.hinweis {
+  border: 1px solid var(--linie);
+  padding: 12px;
+  margin: 14px 0;
+  background: #f9f9f9;
+}
+.hinweis h3 { margin: 0 0 6px; }
+
+.formular { margin-top: 6px; }
+.feld { margin-bottom: 10px; }
+label { display: block; margin-bottom: 4px; }
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--linie);
+  border-radius: 6px;
+  font: inherit;
+}
+
+.aktionen { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.schaltflaeche {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid var(--text);
+  color: var(--weiss);
+  background: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+.schaltflaeche:hover { opacity: .9; }
+.schaltflaeche-hell {
+  background: var(--weiss);
+  color: var(--text);
+}
+
+.hinweis-text { color: var(--gedimmt); margin-top: 6px; }
+
+.weiter { margin: 16px 0 6px; }
+
+.fusszeile {
+  background: var(--grau);
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+  flex: 0 0 auto;
+}

@@ -1,0 +1,175 @@
+.intro{margin-bottom:.5rem}
+.kicker{color:#1C8FE8;font-weight:800;margin:0 0 .25rem}
+.intro h1{margin:.1rem 0 .3rem;font-size:clamp(1.9rem,3.5vw,2.4rem);color:#0a3550;font-weight:900}
+.lead{color:#334155;max-width:70ch}
+
+.filter{display:flex;gap:.5rem;margin:1rem 0}
+.fbtn{border:1px solid var(--border);background:#fff;border-radius:.8rem;padding:.45rem .8rem;font-weight:800;cursor:pointer}
+.fbtn.aktiv,.fbtn:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(28,143,232,.08)}
+
+.preise-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.25rem;
+}
+
+.preis-card{
+  position:relative;
+  background:#eaf4ff;
+  border:1px solid #cfe7ff;
+  border-radius:18px;
+  padding:1.25rem 1rem 1rem;
+  text-align:center;
+  box-shadow:0 8px 20px rgba(28,143,232,.08);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:.45rem;
+}
+
+.preis-card .img{
+  --img-h: 210px;
+  width:100%;
+  max-width:520px;
+  height:var(--img-h);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:.25rem 0 .4rem;
+  background:#fff;
+  border:1px solid #e5f0ff;
+  border-radius:12px;
+  overflow:hidden;
+}
+.preis-card .img img{
+  max-width:100%;
+  max-height:100%;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+}
+
+.preis-card h3{margin:.2rem 0 .1rem;color:#0a3550;font-size:1.35rem;font-weight:900}
+.preis-card h3 small{display:block;font-size:.9rem;font-weight:800;color:#1C8FE8;margin-top:.15rem}
+
+.preis-card .preis{
+  display:flex;
+  align-items:flex-end;
+  gap:.35rem;
+  justify-content:center;
+  margin:.1rem 0 .1rem
+}
+.preis-card .curr{font-weight:900;color:#0a3550}
+.preis-card .val{font-size:2.4rem;line-height:1;font-weight:900;color:#0a3550}
+.preis-card .stern{font-weight:900;color:#0a3550;margin-left:.1rem}
+
+.preis-card .sub{margin:.2rem 0 .6rem;color:#334155}
+.preis-card .button{
+  display:inline-block;
+  background:#3BA6FF;
+  color:#fff;
+  border:0;
+  border-radius:.7rem;
+  padding:.6rem 1rem;
+  font-weight:800;
+  cursor:pointer;
+  box-shadow:0 8px 16px rgba(28,143,232,.22)
+}
+.preis-card .button:hover{transform:translateY(-1px)}
+.preis-card .hint{margin:.4rem 0 0;color:#65809a;font-size:.85rem}
+
+.badge{
+  position:absolute;
+  top:.9rem;
+  right:.9rem;
+  background:#fff;
+  color:#1C8FE8;
+  border:2px solid #cfe7ff;
+  font-weight:900;
+  padding:.25rem .6rem;
+  border-radius:999px;
+  box-shadow:0 6px 14px rgba(28,143,232,.12)
+}
+
+.altpreis{
+  position:relative;
+  display:inline-block;
+  margin:-.1rem 0 .25rem;
+  color:#6b8aa7;
+  font-weight:900
+}
+.altpreis::after{
+  content:"";
+  position:absolute;
+  left:-.35rem;
+  right:-.35rem;
+  top:50%;
+  height:3px;
+  background:#ff6464;
+  transform:rotate(-8deg);
+  border-radius:2px
+}
+
+.preis-card:hover{box-shadow:0 14px 28px rgba(28,143,232,.16)}
+
+.preis-tabelle-wrap{
+  margin-top:3.5rem
+}
+
+.table-scroll{
+  overflow:auto;
+  -webkit-overflow-scrolling:touch;
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:#fff;
+  box-shadow:0 6px 18px rgba(15,23,42,.06);
+  overflow:clip;
+  overflow:hidden
+}
+
+.preis-tabelle{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  min-width:640px
+}
+
+.preis-tabelle caption{
+  text-align:left;
+  padding:1rem 1.1rem;
+  font-weight:800;
+  color:#0a3550
+}
+
+.preis-tabelle thead th{
+  position:sticky;
+  top:0;
+  z-index:1;
+  background:#eaf4ff;
+  color:#0a3550;
+  text-align:left;
+  font-weight:900;
+  border-bottom:1px solid #cfe7ff;
+  padding:.85rem 1.1rem
+}
+.preis-tabelle thead th:first-child{border-top-left-radius:16px}
+.preis-tabelle thead th:last-child{border-top-right-radius:16px}
+
+.preis-tabelle tbody th[scope="row"]{font-weight:800;color:#0a3550;background:#f8fbff}
+.preis-tabelle td,.preis-tabelle th{
+  padding:.75rem 1.1rem;
+  border-bottom:1px solid #eef2f7
+}
+.preis-tabelle tbody tr:hover td,
+.preis-tabelle tbody tr:hover th{background:#f5faff}
+
+.t-hinweis{color:#64748b;margin:.6rem 0 0;font-size:.95rem}
+
+@media (max-width:1080px){
+  .preise-grid{grid-template-columns:repeat(2,1fr)}
+  .preis-card .img{--img-h:190px}
+}
+@media (max-width:640px){
+  .preise-grid{grid-template-columns:1fr}
+  .preis-card .img{--img-h:170px}
+}

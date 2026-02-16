@@ -1,0 +1,103 @@
+.imp-hero{
+  background:#ffffff;
+  border:1px solid var(--border);
+  border-radius:18px;
+  box-shadow:0 10px 28px rgba(15,23,42,.06);
+  padding:1.3rem 1.2rem 1.1rem;
+  margin-bottom:1.1rem;
+}
+.imp-hero h1{
+  margin:.2rem 0 .35rem;
+  font-size:clamp(1.9rem,3.5vw,2.6rem);
+  color:#0a3550;
+  font-weight:900;
+  text-align:center;
+}
+.imp-hero .lead{color:#334155;text-align:center;margin:0 0 .7rem}
+
+.actions{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.btn{cursor:pointer;font-weight:800;border-radius:.7rem;padding:.6rem .95rem}
+.btn.prim{background:#3BA6FF;color:#fff;border:0}
+.btn.ghost{background:#fff;color:#0a3550;border:1px solid #cfe7ff}
+.btn.ghost:hover{border-color:#3BA6FF}
+
+.imp-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+}
+.card{
+  background:#eaf4ff;
+  border:1px solid #cfe7ff;
+  border-radius:16px;
+  padding:1rem 1rem 1.05rem;
+  box-shadow:0 8px 20px rgba(28,143,232,.08);
+}
+.card h2{margin:.2rem 0 .5rem;color:#0a3550;font-size:1.2rem;font-weight:900}
+.card p{color:#334155;margin:.2rem 0}
+.muted{color:#64748b}
+
+.addr{font-style:normal;line-height:1.55;color:#0a3550}
+.addr a{color:#1C8FE8}
+
+.facts{display:grid;grid-template-columns:auto 1fr;gap:.25rem .8rem;margin:.1rem 0}
+.facts div{display:contents}
+.facts dt{font-weight:800;color:#0a3550}
+.facts dd{margin:0;color:#334155}
+
+.bullets{margin:.2rem 0 0 1.1rem}
+.bullets li{margin:.15rem 0}
+
+@media (max-width:1024px){
+  .imp-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .imp-grid{grid-template-columns:1fr}
+}
+
+@media print{
+  @page{ size: A4; margin: 12mm; }
+
+  .kopfzeile,
+  .footer{ display:none !important; }
+
+  html,body{ background:#fff !important; }
+  .section{ padding:0 !important; }
+  .container{
+    max-width:none !important;
+    width:100% !important;
+    padding:0 !important;
+    margin:0 !important;
+  }
+
+  .imp-hero,
+  .card{
+    box-shadow:none !important;
+    border-radius:0 !important;
+    background:#fff !important;
+    border:1px solid #ddd !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .imp-hero{ margin:0 0 10mm !important; padding:8mm !important; border-width:0 !important; }
+  .actions{ display:none !important; }
+
+  .imp-grid{
+    grid-template-columns:1fr !important;
+    gap:6mm !important;
+    margin:0 !important;
+    padding:0 !important;
+  }
+
+  .card h2{ font-size:14pt !important; }
+  .card p, .facts dd, .facts dt, .addr{ font-size:11pt !important; }
+
+  a[href^="http"]::after{
+    content:" (" attr(href) ")";
+    font-size:90%;
+    color:#475569;
+  }
+}

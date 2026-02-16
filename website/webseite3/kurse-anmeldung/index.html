@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kurse & Anmeldung – DriveSafe</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <script defer src="../assets/js/nav.js"></script>
+
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+
+<header class="kopfzeile" role="banner">
+  <div class="container kopf-inhalt">
+
+    <div class="kopf-links">
+      <button class="menue-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="hauptmenue" data-menue-btn>☰ Menü</button>
+      <div class="dropdown" data-dropdown id="hauptmenue" role="menu" aria-label="Hauptmenü">
+        <nav class="dropdown-panel">
+          <a class="dropdown-eintrag" href="../start/">Start</a>
+          <a class="dropdown-eintrag" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+          <a class="dropdown-eintrag" href="../preise/">Preise & Pakete</a>
+          <a class="dropdown-eintrag" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+          <a class="dropdown-eintrag" href="../pruefung/">Prüfungsinfos</a>
+          <a class="dropdown-eintrag" href="../kontakt/">Kontakt</a>
+          <a class="dropdown-eintrag" href="../impressum/">Impressum</a>
+        </nav>
+      </div>
+    </div>
+
+    <a class="marke" href="../start/">
+      <img src="../bilder/DriveSafe-Logo.png" alt="Logo DriveSafe Fahrschule">
+      <span class="marke-text">DriveSafe Fahrschule</span>
+    </a>
+
+    <nav class="hauptnav" aria-label="Hauptnavigation">
+      <a class="nav-link" href="../start/">Start</a>
+      <a class="nav-link" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+      <a class="nav-link" href="../preise/">Preise & Pakete</a>
+      <a class="nav-link" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+      <a class="nav-link" href="../pruefung/">Prüfungsinfos</a>
+      <a class="nav-link" href="../kontakt/">Kontakt</a>
+      <a class="nav-link" href="../impressum/">Impressum</a>
+    </nav>
+
+    <div class="kopf-rechts">
+      <a class="cta-anmelden" href="../kurse-anmeldung/">Anmelden</a>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+
+    <header class="intro">
+      <p class="kicker">Ready für Deine erste Fahr- oder Kurseinheit?</p>
+      <h1>Kurse & Anmeldung</h1>
+    </header>
+
+    <section class="kategorien" aria-label="Führerscheinkategorien auswählen">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" class="tab aktiv" data-cat="B" id="tab-B">Kategorie B (Auto)</button>
+        <button role="tab" aria-selected="false" class="tab" data-cat="A1" id="tab-A1">A1 (Moto bis 125ccm)</button>
+        <button role="tab" aria-selected="false" class="tab" data-cat="A2" id="tab-A2">A2 (Moto 35 kW)</button>
+        <button role="tab" aria-selected="false" class="tab" data-cat="A" id="tab-A">A (unbeschränkt)</button>
+      </div>
+    </section>
+
+    <section class="termine" aria-label="Nächste Kurstermine">
+      <div class="termine-head">
+        <h2>Nächste Termine</h2>
+        <form class="termine-filter" id="filterForm" action="" method="get">
+          <label for="ort" class="sr-only">Ort/Kanton</label>
+          <input id="ort" name="ort" class="eingabe" type="text" list="orte" placeholder="Ort/Kanton filtern">
+          <datalist id="orte">
+            <option value="Bern"><option value="Zürich"><option value="Luzern">
+            <option value="St. Gallen"><option value="Schaffhausen"><option value="Solothurn">
+          </datalist>
+          <button class="btn" type="submit">Filtern</button>
+        </form>
+      </div>
+
+      <div class="alert" id="pruefungHint" hidden></div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="B" data-ort="Bern">
+          <div class="badge">VKU</div>
+          <h3>VKU – Bern Wankdorf</h3>
+          <p>Mo 18:00–22:00 • 2 Abende • 6 Plätze</p>
+          <div class="preis">CHF 180</div>
+          <button class="mini" data-fill="B" data-title="VKU – Bern Wankdorf">Anmelden</button>
+        </article>
+
+        <article class="card" data-cat="B" data-ort="Zürich">
+          <div class="badge">Fahrstunde</div>
+          <h3>Erstlektion – Zürich Oerlikon</h3>
+          <p>Di–Fr • frei wählbar • 12 Plätze</p>
+          <div class="preis">ab CHF 98</div>
+          <button class="mini" data-fill="B" data-title="Erstlektion – Zürich Oerlikon">Anmelden</button>
+        </article>
+
+        <article class="card" data-cat="A1" data-ort="Bern">
+          <div class="badge">Grundkurs A1</div>
+          <h3>Grundkurs A1 – Bern</h3>
+          <p>Sa 09:00–13:00 • 3 Plätze</p>
+          <div class="preis">CHF 180</div>
+          <button class="mini" data-fill="A1" data-title="Grundkurs A1 – Bern">Anmelden</button>
+        </article>
+
+        <article class="card" data-cat="A2" data-ort="Luzern">
+          <div class="badge">Grundkurs A2</div>
+          <h3>Grundkurs A2 – Luzern</h3>
+          <p>Sa 13:30–17:30 • 5 Plätze</p>
+          <div class="preis">CHF 190</div>
+          <button class="mini" data-fill="A2" data-title="Grundkurs A2 – Luzern">Anmelden</button>
+        </article>
+
+        <article class="card" data-cat="A" data-ort="Zürich">
+          <div class="badge">Aufbau A</div>
+          <h3>Aufbaukurs A – Zürich</h3>
+          <p>So 10:00–16:00 • 2 Plätze</p>
+          <div class="preis">CHF 240</div>
+          <button class="mini" data-fill="A" data-title="Aufbaukurs A – Zürich">Anmelden</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="formwrap" aria-label="Anmeldeformular">
+      <h2 id="formTitle">Anmeldung – Kategorie B</h2>
+      <form id="anmeldung" novalidate>
+        <input type="hidden" name="kategorie" id="catField" value="B">
+        <input type="hidden" name="ausgewaehlterTermin" id="terminField" value="">
+
+        <div class="grid">
+          <div class="feld">
+            <label for="name">Name*</label>
+            <input id="name" name="name" required placeholder="Nachname">
+            <p class="fehlermsg" data-for="name"></p>
+          </div>
+          <div class="feld">
+            <label for="vorname">Vorname*</label>
+            <input id="vorname" name="vorname" required placeholder="Vorname">
+            <p class="fehlermsg" data-for="vorname"></p>
+          </div>
+
+          <div class="feld">
+            <label for="email">E-Mail Adresse*</label>
+            <input id="email" name="email" type="email" inputmode="email" required placeholder="name@mail.ch">
+            <p class="fehlermsg" data-for="email"></p>
+          </div>
+          <div class="feld">
+            <label for="phone">Handy-Nr.*</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" required placeholder="+41 79 123 45 67" pattern="^[+0-9 ()-]{7,}$">
+            <p class="fehlermsg" data-for="phone"></p>
+          </div>
+
+          <div class="feld">
+            <label for="adresse">Adresse*</label>
+            <input id="adresse" name="adresse" required placeholder="Strasse 1">
+            <p class="fehlermsg" data-for="adresse"></p>
+          </div>
+          <div class="feld">
+            <label for="plzort">PLZ/Ort*</label>
+            <input id="plzort" name="plzort" required placeholder="3000 Bern">
+            <p class="fehlermsg" data-for="plzort"></p>
+          </div>
+
+          <div class="feld">
+            <label for="geburtsdatum">Geburtsdatum*</label>
+            <input id="geburtsdatum" name="geburtsdatum" type="date" required>
+            <p class="fehlermsg" data-for="geburtsdatum"></p>
+          </div>
+          <div class="feld">
+            <label for="standort">Standort*</label>
+            <input id="standort" name="standort" list="orte" required placeholder="Bern">
+            <p class="fehlermsg" data-for="standort"></p>
+          </div>
+        </div>
+
+        <fieldset class="gruppe gruppe-B" aria-labelledby="b-heading">
+          <legend id="b-heading">Einstellungen (Kategorie B)</legend>
+          <div class="optionen">
+            <label class="opt"><input type="radio" name="getriebe" value="Automat" checked> Automat</label>
+            <label class="opt"><input type="radio" name="getriebe" value="Handschaltung"> Handschaltung</label>
+          </div>
+          <div class="feld">
+            <label for="kursB">Kursauswahl*</label>
+            <select id="kursB" name="kursB" required>
+              <option value="">Bitte wählen…</option>
+              <option>Erstlektion (45 Min)</option>
+              <option>VKU (2 Abende)</option>
+              <option>Intensivpaket (5×45 Min)</option>
+            </select>
+            <p class="fehlermsg" data-for="kursB"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="gruppe gruppe-MOTO" hidden aria-labelledby="moto-heading">
+          <legend id="moto-heading">Einstellungen (Motorrad)</legend>
+          <div class="feld">
+            <label for="motoKlasse">Klasse*</label>
+            <select id="motoKlasse" name="motoKlasse" required>
+              <option value="A1">A1</option>
+              <option value="A2">A2</option>
+              <option value="A">A</option>
+            </select>
+            <p class="fehlermsg" data-for="motoKlasse"></p>
+          </div>
+          <div class="feld">
+            <label for="kursM">Kursauswahl*</label>
+            <select id="kursM" name="kursM" required>
+              <option value="">Bitte wählen…</option>
+              <option>Grundkurs – Teil 1</option>
+              <option>Grundkurs – Teil 2</option>
+              <option>Aufbaukurs</option>
+            </select>
+            <p class="fehlermsg" data-for="kursM"></p>
+          </div>
+          <div class="optionen">
+            <label class="opt"><input type="checkbox" name="eigeneMaschine" value="ja"> Eigene Maschine vorhanden</label>
+          </div>
+        </fieldset>
+
+        <div class="feld feld-wide">
+          <label for="bemerkung">Bemerkung</label>
+          <textarea id="bemerkung" name="bemerkung" rows="4" placeholder="Optionale Nachricht…"></textarea>
+        </div>
+
+        <div class="actions">
+          <button class="prim" type="submit">Absenden</button>
+          <p class="hinweis">Mit * markierte Felder sind Pflicht.</p>
+        </div>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <strong>DriveSafe Fahrschule</strong><br>
+      Sicher zur Prüfung – A/A1/A2 & B
+    </div>
+    <div>
+      <a href="../kurse-anmeldung/">Kurse & Anmeldung</a><br>
+      <a href="../preise/">Preise & Pakete</a>
+    </div>
+    <div>
+      <a href="../fahrzeuge/">Fahrzeuge & Galerie</a><br>
+      <a href="../pruefung/">Prüfungsinfos</a>
+    </div>
+    <div>
+      <a href="../kontakt/">Kontakt</a><br>
+      <a href="../impressum/">Impressum</a>
+    </div>
+  </div>
+  <small class="container">© 2025 DriveSafe • <a href="../impressum/">Impressum</a></small>
+</footer>
+
+</body>
+</html>

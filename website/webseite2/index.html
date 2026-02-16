@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SBB – Mobilität, die verbindet</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,600,700&display=swap">
+  <style>
+    body,h1,h2,h3,h4,h5 {font-family: "Poppins", sans-serif}
+    body {font-size:16px;}
+    .w3-half img{margin-bottom:-6px;margin-top:16px;opacity:0.9;cursor:pointer}
+    .w3-half img:hover{opacity:1}
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="w3-sidebar w3-collapse w3-top sbb-sidebar" style="z-index:3;font-weight:600;" id="mySidebar" aria-label="Hauptmenü">
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-hide-large w3-display-topleft" style="width:100%;font-size:22px" aria-label="Menü schliessen">Menü schliessen</a>
+
+  <div class="w3-container w3-center">
+    <img src="logo-sbb.png" alt="SBB Logo" class="sbb-logo">
+  </div>
+
+  <div class="w3-bar-block">
+    <a href="#showcase" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Start</a>
+    <a href="#facts"    onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Fakten & Zahlen</a>
+    <a href="#services" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Leistungen</a>
+    <a href="#team"     onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Team</a>
+    <a href="#history"  onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Geschichte</a>
+    <a href="#packages" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Angebote</a>
+    <a href="#video"    onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Videos</a>
+    <a href="#map"      onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Standort</a>
+    <a href="#contact"  onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Kontakt</a>
+  </div>
+</nav>
+
+<header class="w3-container w3-top w3-hide-large w3-xlarge w3-padding sbb-topbar">
+  <a href="javascript:void(0)" class="w3-button w3-margin-right" onclick="w3_open()">☰</a>
+  <span class="sbb-topbar-title">SBB</span>
+</header>
+
+<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="Menü schliessen" id="myOverlay"></div>
+
+<div class="w3-main">
+
+  <div class="w3-container" style="margin-top:80px" id="showcase">
+    <h1 class="w3-jumbo"><b>Mobilität, die verbindet.</b></h1>
+    <h2 class="w3-xxxlarge sbb-accent"><b>Schweizweit. Nachhaltig. Zuverlässig.</b></h2>
+    <hr class="sbb-hr">
+    <p class="w3-large w3-text-grey">Die SBB ist das grösste Eisenbahnunternehmen der Schweiz und verbindet Städte, Regionen und Nachbarländer zuverlässig miteinander. Sie spielt eine zentrale Rolle im öffentlichen Verkehr und befördert täglich Millionen von Fahrgästen sowie grosse Mengen an Gütern. Die SBB legt grossen Wert auf Pünktlichkeit, Nachhaltigkeit und moderne Infrastruktur. Mit ihren Angeboten trägt sie massgeblich zur umweltfreundlichen Mobilität in der Schweiz bei.</p>
+  </div>
+
+<div class="w3-container" id="facts" style="margin-top:60px">
+  <h2 class="w3-xxxlarge sbb-accent"><b>Fakten & Zahlen.</b></h2>
+  <hr class="sbb-hr">
+
+  <div class="facts-grid">
+    <div class="fact-card">
+      <div class="fact-num" data-target="2000000">0</div>
+      <div class="fact-label">Fahrgäste pro Tag</div>
+      <p class="fact-note">Durchschnittliche Anzahl beförderter Personen.</p>
+    </div>
+    <div class="fact-card">
+      <div class="fact-num" data-target="3300">0</div>
+      <div class="fact-label">Kilometer Streckennetz</div>
+      <p class="fact-note">Gesamtlänge des betriebenen Netzes.</p>
+    </div>
+    <div class="fact-card">
+      <div class="fact-num" data-target="90">0</div>
+      <div class="fact-label">Pünktlichkeit (%)</div>
+      <p class="fact-note">Anteil pünktlicher Züge.</p>
+    </div>
+    <div class="fact-card">
+      <div class="fact-num" data-target="100">0</div>
+      <div class="fact-label">Bahnstrom aus Wasser (%)</div>
+      <p class="fact-note">Anteil erneuerbarer Energie im Bahnstrom.</p>
+    </div>
+  </div>
+</div>
+
+  <div class="w3-row-padding">
+    <div class="w3-half">
+      <img src="sbb-zug.webp" style="width:100%" onclick="onClick(this)" alt="Zug der SBB">
+      <img src="streckennetz.svg" style="width:100%" onclick="onClick(this)" alt="Streckennetz der SBB">
+    </div>
+    <div class="w3-half">
+      <img src="sbb-zug.png" style="width:100%" onclick="onClick(this)" alt="Zug - Figur der SBB">
+      <img src="bahnhof.jpg" class="bahnhof-bild" onclick="onClick(this)" alt="Bahnhof">
+    </div>
+  </div>
+
+  <div id="modal01" class="w3-modal w3-black" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
+      <img id="img01" class="w3-image" alt="">
+      <p id="caption"></p>
+    </div>
+  </div>
+
+  <div class="w3-container" id="services" style="margin-top:75px">
+    <h2 class="w3-xxxlarge sbb-accent"><b>Leistungen.</b></h2>
+    <hr class="sbb-hr">
+    <p class="w3-large">
+      Die <strong>SBB</strong> bietet weit mehr als Zugfahrten:  
+      Sie verbindet Menschen, Städte und Regionen und schafft damit ein nahtloses Mobilitäts-Ökosystem.  
+      Mit einem dichten Netz an Verbindungen, modernen Zügen und digitalen Services sorgt sie dafür, dass Reisende flexibel und zuverlässig unterwegs sind.  
+      Gleichzeitig leistet die SBB mit Gütertransporten auf der Schiene, nachhaltigen Energielösungen und einem kontinuierlich ausgebauten Bahnnetz einen entscheidenden Beitrag zur Schweizer Wirtschaft und zum Klimaschutz.  
+      Hier finden Sie eine kompakte Übersicht unserer wichtigsten Leistungen.
+    </p>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="service-icon">🚉</div>
+        <h3>Personenverkehr</h3>
+        <p>Direkte, dichte Verbindungen schweizweit & international.</p>
+        <div class="service-buttons">
+          <a href="https://www.sbb.ch/de/fahrplan.html" target="_blank" class="sbb-cta">Fahrplan</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🚛</div>
+        <h3>Güterverkehr</h3>
+        <p>Klimafreundlicher Transport mit SBB Cargo.</p>
+        <div class="service-buttons">
+          <a href="https://www.sbbcargo.com/de/home.html" target="_blank" class="sbb-cta">Cargo</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Digitale Services</h3>
+        <p>Tickets, Fahrplan & Echtzeit in der SBB Mobile App.</p>
+        <div class="service-buttons">
+          <a href="https://digital.sbb.ch/de/" target="_blank" class="sbb-cta">App</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌱</div>
+        <h3>Nachhaltigkeit</h3>
+        <p>100% Wasserkraft im Bahnstromnetz, klare Klimaziele.</p>
+        <div class="service-buttons">
+          <a href="https://company.sbb.ch/de/ueber-die-sbb/verantwortung/nachhaltigkeit.html" target="_blank" class="sbb-cta">Mehr</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🎟️</div>
+        <h3>Tickets & Abos</h3>
+        <p>Vom Einzelticket bis GA & Halbtax – maximal flexibel.</p>
+        <div class="service-buttons">
+          <a href="https://www.sbb.ch/de/abos-billette.html" target="_blank" class="sbb-cta">Abos</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🛤️</div>
+        <h3>Infrastruktur</h3>
+        <p>Modernes Netz, Bahnhöfe & Betrieb rund um die Uhr.</p>
+        <div class="service-buttons">
+          <a href="https://company.sbb.ch/de/ueber-die-sbb/organisation/infrastruktur.html" target="_blank" class="sbb-cta">Infrastruktur</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-panel w3-pale-red w3-leftbar w3-border-red w3-margin-top">
+      <p class="w3-large">
+        <em>„Zuverlässig, sicher und nachhaltig – mit unseren Leistungen hält die SBB die Schweiz in Bewegung.“</em>
+      </p>
+    </div>
+  </div>
+
+  <div class="w3-container" id="team" style="margin-top:75px">
+    <h2 class="w3-xxxlarge sbb-accent"><b>Team.</b></h2>
+    <hr class="sbb-hr">
+
+    <p class="w3-large">
+      Hinter der <strong>SBB</strong> stehen über 30'000 engagierte Mitarbeitende, die jeden Tag die Schweiz bewegen.  
+      Sie arbeiten in den unterschiedlichsten Bereichen – und alle tragen dazu bei, dass Mobilität zuverlässig, sicher und nachhaltig bleibt.
+    </p>
+
+    <p>
+      👨‍✈️ <strong>Lokführerinnen und Lokführer</strong> bringen täglich Millionen Menschen sicher ans Ziel.  
+      Sie sind die Gesichter der Bahn auf der Schiene und sorgen dafür, dass die Züge pünktlich und zuverlässig fahren.  
+    </p>
+
+    <p>
+      🛠️ <strong>Technik- und Ingenieurteams</strong> entwickeln, warten und modernisieren das Bahnnetz sowie die Fahrzeugflotten.  
+      Ob im Bereich Signaltechnik, Energieversorgung oder Brückenbau – ihre Arbeit garantiert, dass die Schweiz auch morgen reibungslos unterwegs sein kann.  
+    </p>
+
+    <p>
+      🙋 <strong>Kundenservice und Verkauf</strong> stehen im direkten Kontakt mit Reisenden.  
+      Sie beraten, unterstützen und helfen bei Fragen rund um Fahrpläne, Tickets und Reisen – am Bahnhof, im Zug und digital.  
+    </p>
+
+    <p>
+      📊 <strong>Management, Planung und IT</strong> steuern komplexe Abläufe im Hintergrund.  
+      Von der Einsatzplanung über die Digitalisierung bis hin zu neuen Mobilitätslösungen entwickeln sie Strategien, die die Zukunft der Bahn gestalten.  
+    </p>
+
+    <p class="w3-large" style="margin-top:24px">
+      Zusammen bilden unsere Mitarbeitenden ein starkes Team, das mit Leidenschaft und Know-how jeden Tag dafür sorgt,  
+      dass die Schweiz in Bewegung bleibt.
+    </p>
+  </div>
+
+<div class="w3-container" id="history" style="margin-top:75px">
+  <h2 class="w3-xxxlarge sbb-accent"><b>Geschichte.</b></h2>
+  <hr class="sbb-hr">
+
+  <ul class="sbb-timeline">
+    <li class="tl-sep"><span>1900–1945 · Aufbau & Elektrifizierung</span></li>
+
+    <li>
+      <span class="tl-year">1902</span>
+      <h4>Gründung der SBB</h4>
+      <p>Zusammenschluss mehrerer Privatbahnen zur <em>Schweizerischen Bundesbahn</em>.</p>
+      <div class="tl-tags"><span class="tl-tag">Gründung</span></div>
+    </li>
+
+    <li>
+      <span class="tl-year">1913–1939</span>
+      <h4>Elektrifizierung der Hauptachsen</h4>
+      <p>Schrittweiser Ersatz der Dampfloks durch elektrischen Betrieb – Grundlage für dichten Takt.</p>
+      <div class="tl-tags"><span class="tl-tag">Elektrifizierung</span></div>
+    </li>
+
+    <li class="tl-sep"><span>1946–1999 · Modernisierung & Takt</span></li>
+
+    <li>
+      <span class="tl-year">1990</span>
+      <h4>Start S-Bahn Zürich</h4>
+      <p>Leistungsfähiges S-Bahn-Netz als Vorbild für weitere Agglomerationen.</p>
+      <div class="tl-tags"><span class="tl-tag">S-Bahn</span><span class="tl-tag">Urban</span></div>
+    </li>
+
+    <li>
+      <span class="tl-year">1987 / 2000er</span>
+      <h4>Bahn 2000</h4>
+      <p>Volksentscheid und Umsetzung: Knotenfahrplan, kürzere Reisezeiten, dichtere Takte.</p>
+      <div class="tl-tags"><span class="tl-tag">Bahn 2000</span><span class="tl-tag">Taktfahrplan</span></div>
+    </li>
+
+    <li>
+      <span class="tl-year">1999</span>
+      <h4>Gründung SBB Cargo</h4>
+      <p>Schienengüterverkehr als eigenständiger Geschäftsbereich.</p>
+      <div class="tl-tags"><span class="tl-tag">Cargo</span></div>
+    </li>
+
+    <li class="tl-sep"><span>2000–2015 · Ausbau & Alpentransit</span></li>
+
+    <li>
+      <span class="tl-year">2004</span>
+      <h4>Bahn 2000 – Stufe 1</h4>
+      <p>Erste grosse Ausbauten gehen in Betrieb: schneller und verlässlicher Fernverkehr.</p>
+      <div class="tl-tags"><span class="tl-tag">Bahn 2000</span></div>
+    </li>
+
+    <li>
+      <span class="tl-year">2007</span>
+      <h4>Lötschberg-Basistunnel</h4>
+      <p>Wichtiger Alpentransit-Baustein (BLS), entlastet Nord–Süd-Achse.</p>
+      <div class="tl-tags"><span class="tl-tag">NEAT</span><span class="tl-tag">Infrastruktur</span></div>
+    </li>
+
+    <li class="tl-sep"><span>2016–heute · NEAT & Digitalisierung</span></li>
+
+    <li>
+      <span class="tl-year">2016</span>
+      <h4>Gotthard-Basistunnel</h4>
+      <p>Längster Eisenbahntunnel der Welt: schnellere Verbindungen durch die Alpen.</p>
+      <div class="tl-tags"><span class="tl-tag">NEAT</span><span class="tl-tag">Gotthard</span></div>
+    </li>
+
+    <li>
+      <span class="tl-year">2020</span>
+      <h4>Ceneri-Basistunnel</h4>
+      <p>Schliesst die Alpentransit-Achse im Süden – kürzere Reisezeiten im Tessin und nach Italien.</p>
+      <div class="tl-tags"><span class="tl-tag">NEAT</span><span class="tl-tag">Ceneri</span></div>
+    </li>
+
+    <li>
+      <span class="tl-year">2020er</span>
+      <h4>Digital & Flotte</h4>
+      <p>Echtzeit-Daten, SBB Mobile, ETCS-Ausbau, neue Fahrzeug­generationen & Modernisierung.</p>
+      <div class="tl-tags"><span class="tl-tag">Digital</span><span class="tl-tag">Flotte</span></div>
+    </li>
+  </ul>
+</div>
+
+  <div class="w3-container" id="packages" style="margin-top:75px">
+    <h2 class="w3-xxxlarge sbb-accent"><b>Angebote.</b></h2>
+    <hr class="sbb-hr">
+
+    <p class="w3-large">
+      Ob tägliches Pendeln, spontane Ausflüge oder internationale Reisen – die <strong>SBB</strong> 
+      bietet für jede Situation das passende Angebot. Einheitlich, flexibel und fair.
+    </p>
+
+    <div class="offer-grid">
+      <div class="offer-card">
+        <h3>🎟️ Für Gelegenheitsreisende</h3>
+        <p>
+          Einzeltickets, Sparbillette und Tageskarten – ideal für alle, die spontan und flexibel bleiben wollen.  
+          Besonders günstig sind Sparbillette.
+        </p>
+        <div class="offer-buttons">
+          <a href="https://www.sbb.ch/de/abos-billette/billette/sparbillette.html" target="_blank" class="sbb-cta">Sparbillette</a>
+        </div>
+      </div>
+
+      <div class="offer-card">
+        <h3>🔄 Für Pendler & Vielfahrer</h3>
+        <p>
+          Mit dem Generalabonnement (GA) die ganze Schweiz unbegrenzt entdecken  
+          oder mit dem Halbtax immer zum halben Preis reisen.  
+          Zusätzlich gibt es Strecken- und Verbundabos für den Arbeitsweg.
+        </p>
+        <div class="offer-buttons">
+          <a href="https://www.sbb.ch/de/abos-billette/abonnemente/ga.html" target="_blank" class="sbb-cta">GA</a>
+          <a href="https://www.sbb.ch/de/abos-billette/abonnemente/halbtax.html" target="_blank" class="sbb-cta">Halbtax</a>
+        </div>
+      </div>
+
+      <div class="offer-card">
+        <h3>👨‍👩‍👧 Für Familien</h3>
+        <p>
+          Mit dem Junior-Abo oder dem Kinder-Mitfahrabo reisen Kinder besonders günstig.  
+          So wird jede Fahrt zum Familienausflug.
+        </p>
+        <div class="offer-buttons">
+          <a href="https://www.sbb.ch/de/billette-angebote/abos/kinder/junior-karte.html" target="_blank" class="sbb-cta">Junior-Karte</a>
+          <a href="https://www.sbb.ch/de/kampagne/mitfahrbillett.html" target="_blank" class="sbb-cta">Mitfahrabo</a>
+        </div>
+      </div>
+
+      <div class="offer-card">
+        <h3>🌍 Für Entdecker & Weltenbummler</h3>
+        <p>
+          Ob Paris, Mailand oder Berlin – internationale Züge verbinden die Schweiz mit Europas Metropolen.  
+          Tickets sind bequem online oder via SBB Mobile App erhältlich.
+        </p>
+        <div class="offer-buttons">
+          <a href="https://www.sbb.ch/de/hilfe-und-kontakt/produkte-services/apps/sbb-mobile-sbb-preview/sbb-mobile-app.html" target="_blank" class="sbb-cta">SBB App</a>
+          <a href="https://sbb.interrail.eu/de/global-pass?gclsrc=aw.ds&gad_source=1&gad_campaignid=21092679302&gclid=CjwKCAjwobnGBhBNEiwAu2mpFGg2rfYsxGrWefAP_c28BShXcaM9lydhSy8erdzKOGGkExis-I9U_BoCMHgQAvD_BwE" target="_blank" class="sbb-cta">Internationale Tickets</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-panel w3-pale-red w3-leftbar w3-border-red w3-margin-top">
+      <p class="w3-large">
+        <em>„Das richtige Angebot für jede Reise – weil Mobilität so vielfältig ist wie unsere Fahrgäste.“</em>
+      </p>
+    </div>
+  </div>
+
+<div class="w3-container" id="video" style="margin-top:75px">
+  <h2 class="w3-xxxlarge sbb-accent"><b>Videos.</b></h2>
+  <hr class="sbb-hr">
+
+  <div class="video-grid">
+    <div class="video-card">
+      <video controls>
+        <source src="Testfahrten neuer FV-Dosto.mp4" type="video/mp4">
+        Dein Browser unterstützt das Video-Tag nicht.
+      </video>
+      <h3>Testfahrten neuer FV-Dosto</h3>
+      <p>Aufnahmen der Probefahrten mit dem neuen Fernverkehrs-Doppelstockzug.</p>
+    </div>
+
+    <div class="video-card">
+      <video controls>
+        <source src="Rettungsübung Zimmerberg-Basistunnel.mp4" type="video/mp4">
+        Dein Browser unterstützt das Video-Tag nicht.
+      </video>
+      <h3>Rettungsübung</h3>
+      <p>Rettungsübung der SBB - Zimmerberg Basistunnel.</p>
+    </div>
+
+    <div class="video-card">
+      <video controls>
+        <source src="SBB_Transportpolizei_Bodycam_mit-Kameraansicht_16-9mp4.mp4" type="video/mp4">
+        Dein Browser unterstützt das Video-Tag nicht.
+      </video>
+      <h3>SBB Transportpolizei</h3>
+      <p>SBB Transportpolizei mit Bodycam Aufnahme - mit einer Kameransicht.</p>
+    </div>
+
+    <div class="video-card">
+      <video controls>
+        <source src="Video Entflechtung Wylerfeld Jungfernfahrt.mp4" type="video/mp4">
+        Dein Browser unterstützt das Video-Tag nicht.
+      </video>
+      <h3>Video Wylerfeld Jungfernfahrt</h3>
+      <p>Das Video zur Jungfernfahrt der Entflechtung Wylerfeld zeigt den erfolgreichen Start des bedeutenden Infrastrukturprojekts, das den Bahnverkehr im Raum Bern nachhaltig entlastet.</p>
+    </div>
+  </div>
+</div>
+
+<div class="w3-container" id="map" style="margin-top:75px">
+  <h2 class="w3-xxxlarge sbb-accent"><b>Standort - meines Lehrbetriebes.</b></h2>
+  <hr class="sbb-hr">
+
+  <div class="w3-responsive" style="border-radius:12px; overflow:hidden; max-width:800px">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d2283.1019269497883!2d7.4626029!3d46.9674779!3m2!1i1024!2i768!4f13.1!2m1!1ssbb%20wankdorf%20karte%20standort!5e1!3m2!1sde!2sch!4v1758399046690!5m2!1sde!2sch" 
+      width="100%" height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      aria-label="Karte: Zürich Hauptbahnhof">
+    </iframe>
+  </div>
+</div>
+
+  <div class="w3-container" id="contact" style="margin-top:75px">
+    <h2 class="w3-xxxlarge sbb-accent"><b>Kontakt.</b></h2>
+    <hr class="sbb-hr">
+    <form class="sbb-form" onsubmit="alert('Danke! Anfrage gesendet.'); return false;">
+      <div class="w3-section">
+        <label for="name">Name</label>
+        <input id="name" class="w3-input w3-border" type="text" required>
+      </div>
+      <div class="w3-section">
+        <label for="email">E-Mail</label>
+        <input id="email" class="w3-input w3-border" type="email" required>
+      </div>
+      <div class="w3-section">
+        <label for="msg">Nachricht</label>
+        <textarea id="msg" class="w3-input w3-border" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="w3-button w3-block w3-padding-large sbb-cta">Absenden</button>
+    </form>  
+  </div>
+
+</div>
+
+<footer class="w3-light-grey w3-container w3-padding-32 sbb-footer">
+  <p class="w3-small">© <span id="year"></span> SBB – Demoseite</p>
+</footer>
+
+<script>
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+function onClick(el) {
+  document.getElementById("img01").src = el.src;
+  document.getElementById("modal01").style.display = "block";
+  document.getElementById("caption").innerHTML = el.alt;
+}
+
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") {
+    document.getElementById("modal01").style.display = "none";
+  }
+});
+
+(() => {
+  const els = document.querySelectorAll('.fact-num');
+  if(!els.length) return;
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(e => {
+      if(!e.isIntersecting) return;
+      const el = e.target;
+      const target = +el.dataset.target || 0;
+      let cur = 0;
+      const step = Math.max(1, Math.round(target / 60));
+      const tick = () => {
+        cur += step;
+        if(cur >= target){ el.textContent = target.toLocaleString('de-CH'); return; }
+        el.textContent = cur.toLocaleString('de-CH');
+        requestAnimationFrame(tick);
+      };
+      tick();
+      obs.unobserve(el);
+    });
+  }, { threshold: 0.25 });
+  els.forEach(el => io.observe(el));
+})();
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

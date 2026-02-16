@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start – DriveSafe Fahrschule</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="page.css">
+  <script defer src="../assets/js/nav.js"></script>
+  <script defer src="page.js"></script>
+</head>
+<body>
+
+<header class="kopfzeile" role="banner">
+  <div class="container kopf-inhalt">
+
+    <div class="kopf-links">
+      <button class="menue-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="hauptmenue" data-menue-btn>☰ Menü</button>
+      <div class="dropdown" data-dropdown id="hauptmenue" role="menu" aria-label="Hauptmenü">
+        <nav class="dropdown-panel">
+          <a class="dropdown-eintrag" href="../start/">Start</a>
+          <a class="dropdown-eintrag" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+          <a class="dropdown-eintrag" href="../preise/">Preise & Pakete</a>
+          <a class="dropdown-eintrag" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+          <a class="dropdown-eintrag" href="../pruefung/">Prüfungsinfos</a>
+          <a class="dropdown-eintrag" href="../kontakt/">Kontakt</a>
+          <a class="dropdown-eintrag" href="../impressum/">Impressum</a>
+        </nav>
+      </div>
+    </div>
+
+    <a class="marke" href="../start/">
+      <img src="../bilder/DriveSafe-Logo.png" alt="Logo DriveSafe Fahrschule">
+      <span class="marke-text">DriveSafe Fahrschule</span>
+    </a>
+
+    <nav class="hauptnav" aria-label="Hauptnavigation">
+      <a class="nav-link" href="../start/">Start</a>
+      <a class="nav-link" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+      <a class="nav-link" href="../preise/">Preise & Pakete</a>
+      <a class="nav-link" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+      <a class="nav-link" href="../pruefung/">Prüfungsinfos</a>
+      <a class="nav-link" href="../kontakt/">Kontakt</a>
+      <a class="nav-link" href="../impressum/">Impressum</a>
+    </nav>
+
+    <div class="kopf-rechts">
+      <a class="cta-anmelden" href="../kurse-anmeldung/">Anmelden</a>
+    </div>
+  </div>
+</header>
+
+<main class="start">
+
+  <section class="hero" id="hero">
+    <div class="hero-slider" data-hero>
+      <div class="hero-slide aktiv" style="--bg: url('../assets/img/hero-1.jpg');"></div>
+      <div class="hero-slide" style="--bg: url('../assets/img/hero-2.jpg');"></div>
+      <div class="hero-slide" style="--bg: url('../assets/img/hero-3.jpg');"></div>
+      <div class="hero-slide" style="--bg: url('../assets/img/hero-4.jpg');"></div>
+    </div>
+
+    <div class="hero-inhalt container">
+      <h1 class="hero-titel">Deine Mobilität<br>beginnt hier.</h1>
+      <a class="button-ghost" href="#intro">Mehr erfahren</a>
+
+      <div class="hero-dots" aria-label="Slider-Steuerung">
+        <button class="dot aktiv" type="button" aria-label="Bild 1"></button>
+        <button class="dot" type="button" aria-label="Bild 2"></button>
+        <button class="dot" type="button" aria-label="Bild 3"></button>
+        <button class="dot" type="button" aria-label="Bild 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat">
+        <div class="stat-icon" aria-hidden="true">🚗</div>
+        <div class="stat-zahl">6</div>
+        <div class="stat-label">Fahrschulfahrzeuge</div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon" aria-hidden="true">🪪</div>
+        <div class="stat-zahl">2550</div>
+        <div class="stat-label">Fahrschüler pro Jahr</div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon" aria-hidden="true">👨‍🏫</div>
+        <div class="stat-zahl">3</div>
+        <div class="stat-label">Fahrlehrer</div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon" aria-hidden="true">🗣️</div>
+        <div class="stat-zahl">1</div>
+        <div class="stat-label">Sprache</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro" id="intro">
+    <div class="container intro-wrap">
+      <div class="intro-text">
+        <h2>Fahrschule in Deiner Region</h2>
+        <p>
+          Willkommen bei der DriveSafe Fahrschule. Die Wahl der richtigen Fahrschule und des passenden Fahrlehrers
+          sind wichtige Voraussetzungen, damit du von Anfang an Freude am Fahren hast und dich hinter dem Steuer wohl fühlst.
+          Unser Team begleitet dich professionell und individuell auf dem Weg zum Führerschein.
+        </p>
+        <a class="button-prim" href="../kontakt/">Mehr über uns</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="standorte">
+    <div class="container standorte-grid">
+      <div class="standorte-text">
+        <div class="section-kicker">Standorte</div>
+        <h3>Unsere Standorte in der Schweiz</h3>
+        <p>Wähle hier ganz einfach deinen bevorzugten Standort.</p>
+
+        <div class="suche">
+          <form class="suche-form" action="../kurse-anmeldung/" method="get">
+            <label for="standort" class="sr-only">Kanton wählen</label>
+            <input
+              id="standort"
+              class="eingabe"
+              type="text"
+              name="ort"
+              list="orte"
+              placeholder="Kanton wählen"
+              aria-label="Kanton wählen">
+            <button class="btn-buchen" type="submit">Jetzt buchen</button>
+            <datalist id="orte">
+              <option value="Bern">
+              <option value="Zürich">
+              <option value="Luzern">
+              <option value="St. Gallen">
+              <option value="Schaffhausen">
+              <option value="Solothurn">
+            </datalist>
+          </form>
+
+          <div class="chips">
+            <a class="chip" href="../kurse-anmeldung/?ort=Bern">Bern</a>
+            <a class="chip" href="../kurse-anmeldung/?ort=Z%C3%BCrich">Zürich</a>
+            <a class="chip" href="../kurse-anmeldung/?ort=Luzern">Luzern</a>
+            <a class="chip" href="../kurse-anmeldung/?ort=St.%20Gallen">St. Gallen</a>
+            <a class="chip" href="../kurse-anmeldung/?ort=Schaffhausen">Schaffhausen</a>
+            <a class="chip" href="../kurse-anmeldung/?ort=Solothurn">Solothurn</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="karte">
+        <img
+          src="../assets/img/ch-map.jpg"
+          alt="Karte der Schweiz mit Markern"
+          loading="lazy" width="1200" height="700">
+      </figure>
+    </div>
+  </section>
+
+  <section class="vorteile">
+    <div class="container">
+      <h2 class="v-title">Warum Fahrschule DriveSafe?</h2>
+      <p class="v-lead">
+        DriveSafe ist eine moderne Fahrschule, die mit der Zeit geht. Wir unterscheiden uns bewusst
+        und aus guten Gründen von Billig-Fahrschulen und Teilzeitfahrlehrern.
+      </p>
+
+      <div class="v-grid">
+        <article class="v-item">
+          <div class="v-icon" aria-hidden="true">🗺️</div>
+          <h3>Prüfungsgebiet</h3>
+          <p>Wir schulen mitten im Prüfungsgebiet – effizient, zielgerichtet und ohne unnötige Kosten.</p>
+        </article>
+
+        <article class="v-item">
+          <div class="v-icon" aria-hidden="true">🚘</div>
+          <h3>Moderne Autos</h3>
+          <p>Aktuelle Fahrzeugmodelle mit modernen Assistenzsystemen – sicher und realitätsnah lernen.</p>
+        </article>
+
+        <article class="v-item">
+          <div class="v-icon" aria-hidden="true">📚</div>
+          <h3>Fahrunterricht</h3>
+          <p>Methodisch-didaktisch auf dem neuesten Stand – klar strukturiert und individuell.</p>
+        </article>
+
+        <article class="v-item">
+          <div class="v-icon" aria-hidden="true">⭐</div>
+          <h3>Geld-zurück-Garantie</h3>
+          <p>Erwartungen nicht erfüllt? Transparente Regelung mit Rückerstattungs-Option.</p>
+        </article>
+
+        <article class="v-item">
+          <div class="v-icon" aria-hidden="true">🤝</div>
+          <h3>Teamwork</h3>
+          <p>Regelmässiger Austausch, klare Lernziele – so kommst du effizient zum Ausweis.</p>
+        </article>
+
+        <article class="v-item">
+          <div class="v-icon" aria-hidden="true">🗣️</div>
+          <h3>1 Sprache</h3>
+          <p>Ausbildung in einer Sprache möglich auf viele verschiedene Kantone verteilt.</p>
+        </article>
+      </div>
+
+      <div class="v-cta">
+        <a class="button-prim" href="../kontakt/">Mehr über uns</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <strong>DriveSafe Fahrschule</strong><br>
+      Sicher zur Prüfung – A/A1/A2 & B
+    </div>
+    <div>
+      <a href="../kurse-anmeldung/">Kurse & Anmeldung</a><br>
+      <a href="../preise/">Preise & Pakete</a>
+    </div>
+    <div>
+      <a href="../fahrzeuge/">Fahrzeuge & Galerie</a><br>
+      <a href="../pruefung/">Prüfungsinfos</a>
+    </div>
+    <div>
+      <a href="../kontakt/">Kontakt</a><br>
+      <a href="../impressum/">Impressum</a>
+    </div>
+  </div>
+  <small class="container">© 2025 DriveSafe • <a href="../impressum/">Impressum</a></small>
+</footer>
+
+</body>
+</html>

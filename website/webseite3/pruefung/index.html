@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prüfungsinfos – DriveSafe</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <script defer src="../assets/js/nav.js"></script>
+
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+
+<header class="kopfzeile" role="banner">
+  <div class="container kopf-inhalt">
+
+    <div class="kopf-links">
+      <button class="menue-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="hauptmenue" data-menue-btn>☰ Menü</button>
+      <div class="dropdown" data-dropdown id="hauptmenue" role="menu" aria-label="Hauptmenü">
+        <nav class="dropdown-panel">
+          <a class="dropdown-eintrag" href="../start/">Start</a>
+          <a class="dropdown-eintrag" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+          <a class="dropdown-eintrag" href="../preise/">Preise & Pakete</a>
+          <a class="dropdown-eintrag" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+          <a class="dropdown-eintrag" href="../pruefung/">Prüfungsinfos</a>
+          <a class="dropdown-eintrag" href="../kontakt/">Kontakt</a>
+          <a class="dropdown-eintrag" href="../impressum/">Impressum</a>
+        </nav>
+      </div>
+    </div>
+
+    <a class="marke" href="../start/">
+      <img src="../bilder/DriveSafe-Logo.png" alt="Logo DriveSafe Fahrschule">
+      <span class="marke-text">DriveSafe Fahrschule</span>
+    </a>
+
+    <nav class="hauptnav" aria-label="Hauptnavigation">
+      <a class="nav-link" href="../start/">Start</a>
+      <a class="nav-link" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+      <a class="nav-link" href="../preise/">Preise & Pakete</a>
+      <a class="nav-link" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+      <a class="nav-link" href="../pruefung/">Prüfungsinfos</a>
+      <a class="nav-link" href="../kontakt/">Kontakt</a>
+      <a class="nav-link" href="../impressum/">Impressum</a>
+    </nav>
+
+    <div class="kopf-rechts">
+      <a class="cta-anmelden" href="../kurse-anmeldung/">Anmelden</a>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+
+    <header class="intro">
+      <h1>Alle Schritte zur Fahrprüfung – verständlich erklärt.</h1>
+      <p class="lead">Hier findest du eine kompakte Übersicht zum Ablauf, zum Ort der Prüfung und zu den mitzubringenden Dokumenten.</p>
+    </header>
+
+    <section class="deck">
+      <article class="tile">
+        <h2>Ablauf bis zur Prüfung</h2>
+
+        <div class="progress" aria-live="polite">
+          <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+          <span class="progress-text"><strong>0%</strong> erledigt</span>
+        </div>
+
+        <form class="checklist" id="ablaufList">
+          <label class="cl-item">
+            <input type="checkbox" name="nothelfer"> Nothelferkurs abgeschlossen
+          </label>
+          <label class="cl-item">
+            <input type="checkbox" name="theorie"> Theorieprüfung bestanden
+          </label>
+          <label class="cl-item">
+            <input type="checkbox" name="vku"> Verkehrskunde (VKU) absolviert
+          </label>
+          <label class="cl-item">
+            <input type="checkbox" name="fahrstunden"> Genügend Fahrstunden / Lernziele erreicht
+          </label>
+          <label class="cl-item">
+            <input type="checkbox" name="kontrollfahrt"> Interne Kontrollfahrt bestanden
+          </label>
+          <label class="cl-item">
+            <input type="checkbox" name="termin"> Prüfungstermin erhalten
+          </label>
+        </form>
+
+        <div class="tile-actions">
+          <a class="button-prim" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+          <button class="button-ghost reset" type="button" data-reset>Ablauf zurücksetzen</button>
+        </div>
+      </article>
+
+      <article class="tile">
+        <h2>Wo findet sie statt</h2>
+        <p class="muted">Die praktische Prüfung findet beim Strassenverkehrsamt deines Kantons statt. Wähle deinen Standort:</p>
+
+        <form class="ort">
+          <label for="pr-ort" class="sr-only">Ort/Kanton</label>
+          <input id="pr-ort" class="eingabe" type="text" name="ort" list="orte" placeholder="z. B. Bern, Zürich, Luzern">
+          <datalist id="orte">
+            <option value="Bern">
+            <option value="Zürich">
+            <option value="Luzern">
+            <option value="St. Gallen">
+            <option value="Schaffhausen">
+            <option value="Solothurn">
+          </datalist>
+          <a class="button-prim" id="zuTerminen" href="../kurse-anmeldung/">Termine anzeigen</a>
+        </form>
+
+        <figure class="map">
+          <img src="../assets/img/ch-map.jpg" alt="Schweizkarte – Prüfungsstandorte" loading="lazy" width="1200" height="700">
+        </figure>
+
+        <p class="note">Tipp: Trainiere im Prüfungsgebiet – unsere Fahrlehrer kennen die typischen Routen.</p>
+      </article>
+
+      <article class="tile">
+        <h2>Zum Mitnehmen</h2>
+
+        <ul class="packlist">
+          <li>Lernfahrausweis</li>
+          <li>ID oder Pass</li>
+          <li>Einladungsschreiben / Prüfungstermin</li>
+          <li>Brille / Kontaktlinsen (falls im Ausweis vermerkt)</li>
+          <li>Prüfungsgebühr (falls bar verlangt)</li>
+        </ul>
+
+        <div class="tile-actions">
+          <a class="button-prim" href="../kurse-anmeldung/">Jetzt Termin sichern</a>
+        </div>
+
+        <details class="faq">
+          <summary>Was passiert, wenn ich die Prüfung nicht bestehe?</summary>
+          <p>Keine Sorge: Du erhältst Feedback der Expertin / des Experten. Wir planen gemeinsam die nächsten Schritte und bereiten dich gezielt auf den nächsten Termin vor.</p>
+        </details>
+        <details class="faq">
+          <summary>Kann ich mit Automat lernen und mit Schaltung prüfen?</summary>
+          <p>Ja, aber beachte die geltenden Regelungen. Empfohlen ist, die Fahrpraxis auf dem Getriebe zu sammeln, mit dem du auch prüfst.</p>
+        </details>
+      </article>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <strong>DriveSafe Fahrschule</strong><br>
+      Sicher zur Prüfung – A/A1/A2 & B
+    </div>
+    <div>
+      <a href="../kurse-anmeldung/">Kurse & Anmeldung</a><br>
+      <a href="../preise/">Preise & Pakete</a>
+    </div>
+    <div>
+      <a href="../fahrzeuge/">Fahrzeuge & Galerie</a><br>
+      <a href="../pruefung/">Prüfungsinfos</a>
+    </div>
+    <div>
+      <a href="../kontakt/">Kontakt</a><br>
+      <a href="../impressum/">Impressum</a>
+    </div>
+  </div>
+  <small class="container">© 2025 DriveSafe • <a href="../impressum/">Impressum</a></small>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – DriveSafe</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <script defer src="../assets/js/nav.js"></script>
+
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+
+<header class="kopfzeile" role="banner">
+  <div class="container kopf-inhalt">
+
+    <div class="kopf-links">
+      <button class="menue-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="hauptmenue" data-menue-btn>☰ Menü</button>
+      <div class="dropdown" data-dropdown id="hauptmenue" role="menu" aria-label="Hauptmenü">
+        <nav class="dropdown-panel">
+          <a class="dropdown-eintrag" href="../start/">Start</a>
+          <a class="dropdown-eintrag" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+          <a class="dropdown-eintrag" href="../preise/">Preise & Pakete</a>
+          <a class="dropdown-eintrag" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+          <a class="dropdown-eintrag" href="../pruefung/">Prüfungsinfos</a>
+          <a class="dropdown-eintrag" href="../kontakt/">Kontakt</a>
+          <a class="dropdown-eintrag" href="../impressum/">Impressum</a>
+        </nav>
+      </div>
+    </div>
+
+    <a class="marke" href="../start/">
+      <img src="../bilder/DriveSafe-Logo.png" alt="Logo DriveSafe Fahrschule">
+      <span class="marke-text">DriveSafe Fahrschule</span>
+    </a>
+
+    <nav class="hauptnav" aria-label="Hauptnavigation">
+      <a class="nav-link" href="../start/">Start</a>
+      <a class="nav-link" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+      <a class="nav-link" href="../preise/">Preise & Pakete</a>
+      <a class="nav-link" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+      <a class="nav-link" href="../pruefung/">Prüfungsinfos</a>
+      <a class="nav-link" href="../kontakt/">Kontakt</a>
+      <a class="nav-link" href="../impressum/">Impressum</a>
+    </nav>
+
+    <div class="kopf-rechts">
+      <a class="cta-anmelden" href="../kurse-anmeldung/">Anmelden</a>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+
+    <header class="intro">
+      <h1>Kontakt</h1>
+      <p class="lead">Hast du eine Frage oder möchtest du dich beraten lassen? Melde dich – wir helfen gerne weiter.</p>
+    </header>
+
+    <section class="kontakt-grid">
+      <article class="card">
+        <h2>Öffnungszeiten</h2>
+        <dl class="hours">
+          <div><dt>Montag</dt><dd>09:00–12:00 & 13:30–18:00</dd></div>
+          <div><dt>Dienstag</dt><dd>09:00–12:00 & 13:30–18:00</dd></div>
+          <div><dt>Mittwoch</dt><dd>09:00–12:00 & 13:30–18:00</dd></div>
+          <div><dt>Donnerstag</dt><dd>09:00–12:00 & 13:30–18:00</dd></div>
+          <div><dt>Freitag</dt><dd>09:00–16:00</dd></div>
+          <div><dt>Sa/So</dt><dd>geschlossen</dd></div>
+        </dl>
+        <p class="muted">Telefonisch sind wir in diesen Zeiten erreichbar. Fahrstunden finden auch ausserhalb statt.</p>
+      </article>
+
+      <article class="card">
+        <h2>Standort (Prüfungszentrum)</h2>
+        <address class="addr" id="adresse">
+          Prüfungszentrum Wankdorf<br>
+          3014 Bern
+        </address>
+
+        <div class="map-embed">
+          <iframe
+            title="Prüfungszentrum Wankdorf – Karte"
+            src="https://www.google.com/maps?q=Pr%C3%BCfungszentrum%20Wankdorf%2C%20Bern&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Google Maps – Prüfungszentrum Wankdorf, Bern">
+          </iframe>
+        </div>
+
+        <div class="map-actions">
+          <button class="button-ghost" type="button" id="copyAddr">Adresse kopieren</button>
+          <a class="button-prim" id="mapsLink"
+             href="https://www.google.com/maps/dir/?api=1&destination=Pr%C3%BCfungszentrum%20Wankdorf%2C%20Bern"
+             target="_blank" rel="noopener">Route planen</a>
+        </div>
+
+      </article>
+
+      <article class="card form-card">
+        <h2>Kontaktformular</h2>
+
+        <form id="kontaktForm" novalidate>
+          <div class="grid">
+            <div class="feld">
+              <label for="vorname">Vorname*</label>
+              <input id="vorname" name="vorname" required placeholder="Vorname">
+              <p class="fehlermsg" data-for="vorname"></p>
+            </div>
+            <div class="feld">
+              <label for="name">Nachname*</label>
+              <input id="name" name="name" required placeholder="Nachname">
+              <p class="fehlermsg" data-for="name"></p>
+            </div>
+
+            <div class="feld">
+              <label for="email">E-Mail*</label>
+              <input id="email" name="email" type="email" inputmode="email" required placeholder="name@mail.ch">
+              <p class="fehlermsg" data-for="email"></p>
+            </div>
+            <div class="feld">
+              <label for="phone">Telefon</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="+41 79 123 45 67" pattern="^[+0-9 ()-]{7,}$">
+              <p class="fehlermsg" data-for="phone"></p>
+            </div>
+
+            <div class="feld">
+              <label for="betreff">Betreff*</label>
+              <select id="betreff" name="betreff" required>
+                <option value="">Bitte wählen…</option>
+                <option>Allgemeine Frage</option>
+                <option>Kursberatung / Anmeldung</option>
+                <option>Preis & Pakete</option>
+                <option>Fahrzeuge</option>
+              </select>
+              <p class="fehlermsg" data-for="betreff"></p>
+            </div>
+            <div class="feld">
+              <label for="standortWunsch">Wunsch-Standort</label>
+              <input id="standortWunsch" name="standortWunsch" list="orte" placeholder="z. B. Bern">
+            </div>
+
+            <div class="feld feld-wide">
+              <label for="nachricht">Nachricht*</label>
+              <textarea id="nachricht" name="nachricht" rows="5" required placeholder="Wie können wir helfen?"></textarea>
+              <p class="fehlermsg" data-for="nachricht"></p>
+            </div>
+
+            <div class="feld feld-wide agree">
+              <label class="chk">
+                <input type="checkbox" id="agree" required> Ich stimme der Verarbeitung meiner Angaben zum Zweck der Kontaktaufnahme zu.
+              </label>
+              <p class="fehlermsg" data-for="agree"></p>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button class="prim" type="submit">Absenden</button>
+            <p class="hinweis">Mit * markierte Felder sind Pflicht.</p>
+          </div>
+
+          <div class="success" id="successMsg" hidden>Danke! Deine Nachricht wurde gesendet. Wir melden uns bald.</div>
+        </form>
+      </article>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div><strong>DriveSafe Fahrschule</strong><br>Sicher zur Prüfung – A/A1/A2 & B</div>
+    <div><a href="../kurse-anmeldung/">Kurse & Anmeldung</a><br><a href="../preise/">Preise & Pakete</a></div>
+    <div><a href="../fahrzeuge/">Fahrzeuge & Galerie</a><br><a href="../pruefung/">Prüfungsinfos</a></div>
+    <div><a href="../kontakt/">Kontakt</a><br><a href="../impressum/">Impressum</a></div>
+  </div>
+  <small class="container">© 2025 DriveSafe • <a href="../impressum/">Impressum</a></small>
+</footer>
+
+<datalist id="orte">
+  <option value="Bern"><option value="Zürich"><option value="Luzern">
+  <option value="St. Gallen"><option value="Schaffhausen"><option value="Solothurn">
+</datalist>
+
+</body>
+</html>

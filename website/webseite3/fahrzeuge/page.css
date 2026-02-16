@@ -1,0 +1,90 @@
+.intro{margin-bottom:.5rem}
+.kicker{color:#1C8FE8;font-weight:800;margin:0 0 .25rem}
+.intro h1{margin:.1rem 0 .3rem;font-size:clamp(1.9rem,3.5vw,2.4rem);color:#0a3550;font-weight:900}
+.lead{color:#334155;max-width:70ch}
+
+.filter{display:flex;gap:.5rem;margin:1rem 0}
+.fbtn{border:1px solid var(--border);background:#fff;border-radius:.8rem;padding:.45rem .8rem;font-weight:800;cursor:pointer}
+.fbtn.aktiv,.fbtn:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(28,143,232,.08)}
+
+.fleet-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.25rem;
+}
+
+.veh-card{
+  position:relative;
+  background:#eaf4ff;
+  border:1px solid #cfe7ff;
+  border-radius:18px;
+  padding:1rem 1rem 1.1rem;
+  box-shadow:0 8px 20px rgba(28,143,232,.08);
+  display:flex;
+  flex-direction:column;
+  gap:.6rem;
+}
+.veh-card .tag{
+  position:absolute;
+  top:.9rem;
+  right:.9rem;
+  background:#fff;
+  color:#1C8FE8;
+  border:2px solid #cfe7ff;
+  font-weight:900;
+  padding:.25rem .6rem;
+  border-radius:999px;
+  box-shadow:0 6px 14px rgba(28,143,232,.12);
+}
+
+.veh-media{
+  width:100%;
+  aspect-ratio:16/9;
+  background:#fff;
+  border:1px solid #e5f0ff;
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:.25rem;
+}
+
+.veh-media img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+
+.veh-card h3{margin:.2rem 0 0;color:#0a3550;font-size:1.25rem;font-weight:900}
+.veh-card .sub{margin:0;color:#496072}
+
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem .9rem;margin:.2rem 0 .3rem}
+.specs div{display:contents}
+.specs dt{font-weight:800;color:#0a3550}
+.specs dd{margin:0;color:#334155}
+
+.button{
+  align-self:flex-start;
+  background:#3BA6FF;
+  color:#fff;
+  border:0;
+  border-radius:.7rem;
+  padding:.55rem 1rem;
+  font-weight:800;
+  cursor:pointer;
+  box-shadow:0 8px 16px rgba(28,143,232,.22);
+  margin-top:auto;
+}
+.button:hover{transform:translateY(-1px)}
+.veh-card:hover{box-shadow:0 14px 28px rgba(28,143,232,.16)}
+
+@media (max-width:1080px){
+  .fleet-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .fleet-grid{grid-template-columns:1fr}
+  .specs{grid-template-columns:1fr}
+}

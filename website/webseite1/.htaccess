@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "Geschützter Bereich"
+AuthUserFile /srv/vhosts/inf-293-24n-m293user11.iet-gibb.net/tmp/.htpasswd
+Require valid-user

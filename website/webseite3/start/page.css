@@ -1,0 +1,71 @@
+.hero{position:relative;min-height:64vh;color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(0,0,0,.15));z-index:1}
+.hero-slider{position:absolute;inset:0;z-index:0}
+.hero-slide{position:absolute;inset:0;background:var(--bg) center/cover no-repeat;opacity:0;transition:opacity .7s ease;will-change:opacity}
+.hero-slide.aktiv{opacity:1}
+.hero-inhalt{position:relative;z-index:2;padding:8vh 0 10vh}
+.hero-titel{margin:0 0 1.5rem 0;font-size:clamp(2rem,5vw,4rem);line-height:1.1;font-weight:900}
+.button-ghost{display:inline-block;color:#fff;padding:.7rem 1.1rem;border:2px solid rgba(255,255,255,.85);border-radius:.6rem}
+.button-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-dots{display:flex;gap:.8rem;align-items:center;margin-top:3rem}
+.dot{width:34px;height:3px;border:0;padding:0;border-radius:3px;background:rgba(255,255,255,.45);cursor:pointer}
+.dot.aktiv{background:#3BA6FF}
+
+.stats{background:#2f90d3;color:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:.55rem 0}
+.stat{text-align:center}
+.stat-icon{font-size:1.6rem;opacity:.95;margin-bottom:.15rem}
+.stat-zahl{font-size:1.6rem;font-weight:800;line-height:1.15}
+.stat-label{opacity:.95;font-size:.95rem}
+
+.intro{background:transparent;color:var(--text)}
+.intro-wrap{padding:4rem 0 2rem}
+.intro-text{max-width:750px}
+.intro h2{font-size:clamp(1.8rem,3.2vw,2.6rem);color:#0a3550;margin:0 0 1rem 0;font-weight:900}
+.intro p{font-size:1.1rem;color:#1f2a37;margin:0 0 1.25rem 0}
+.button-prim{display:inline-block;background:#3BA6FF;color:#fff;padding:.7rem 1.1rem;border-radius:.6rem;font-weight:800}
+.button-prim:hover{background:#1C8FE8}
+
+.standorte{background:transparent}
+.standorte-grid{padding:2.5rem 0 4rem;display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:center}
+.section-kicker{color:#1C8FE8;font-weight:800;margin-bottom:.3rem}
+.standorte h3{margin:.2rem 0 1rem 0;font-size:clamp(1.6rem,3vw,2.2rem);color:#0a3550;font-weight:900}
+.standorte p{color:#334155;margin:0 0 1rem 0}
+
+.suche{margin-top:.5rem}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.suche-form{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.eingabe{flex:1 1 260px;background:#eef3f7;border:1px solid #dbe3ea;border-radius:.6rem;padding:.7rem .9rem;color:#0f172a}
+.eingabe:focus{outline:2px solid #3BA6FF;border-color:transparent}
+.btn-buchen{padding:.7rem 1.1rem;border:none;border-radius:.6rem;background:#3BA6FF;color:#fff;font-weight:800;cursor:pointer}
+.btn-buchen:hover{background:#1C8FE8}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}
+.chip{display:inline-block;padding:.5rem .8rem;border:1px solid #dbe3ea;border-radius:999px;background:#fff;color:#0f172a;font-weight:600;line-height:1}
+.chip:hover{border-color:#3BA6FF;color:#0a3550;background:#f3f8ff}
+
+.karte{background:#fff;padding:10px;border:2px solid #3BA6FF;border-radius:14px;box-shadow:0 6px 18px rgba(15,23,42,.08)}
+.karte img{width:100%;border-radius:10px}
+
+.vorteile{padding:2rem 0 4rem}
+.v-title{font-size:clamp(1.9rem,3.5vw,2.8rem);color:#0a3550;margin:0 0 .75rem 0;font-weight:900}
+.v-lead{max-width:900px;font-size:1.15rem;color:#1f2a37;margin:0 0 2rem 0}
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 2.5rem;margin-top:1rem}
+.v-item h3{margin:.6rem 0 .4rem;color:#0a3550;font-size:1.25rem}
+.v-item p{color:#334155;margin:0}
+.v-icon{width:56px;height:56px;border:2px solid #3BA6FF;color:#1C8FE8;display:grid;place-items:center;border-radius:12px;font-size:1.6rem}
+.v-cta{margin-top:2rem}
+
+@media (max-width:960px){
+  .stats-grid{padding:.5rem 0}
+  .stat-icon{font-size:1.4rem}
+  .stat-zahl{font-size:1.45rem}
+  .standorte-grid{grid-template-columns:1fr}
+  .v-grid{grid-template-columns:repeat(2,1fr)}
+  .hero{min-height:56vh}
+}
+@media (max-width:600px){
+  .stats-grid{grid-template-columns:1fr}
+  .v-grid{grid-template-columns:1fr}
+  .hero-inhalt{padding:7vh 0 8vh}
+  .hero-dots{margin-top:2rem}
+}

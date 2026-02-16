@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preise & Pakete – DriveSafe</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <script defer src="../assets/js/nav.js"></script>
+
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+
+<header class="kopfzeile" role="banner">
+  <div class="container kopf-inhalt">
+
+    <div class="kopf-links">
+      <button class="menue-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="hauptmenue" data-menue-btn>☰ Menü</button>
+      <div class="dropdown" data-dropdown id="hauptmenue" role="menu" aria-label="Hauptmenü">
+        <nav class="dropdown-panel">
+          <a class="dropdown-eintrag" href="../start/">Start</a>
+          <a class="dropdown-eintrag" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+          <a class="dropdown-eintrag" href="../preise/">Preise & Pakete</a>
+          <a class="dropdown-eintrag" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+          <a class="dropdown-eintrag" href="../pruefung/">Prüfungsinfos</a>
+          <a class="dropdown-eintrag" href="../kontakt/">Kontakt</a>
+          <a class="dropdown-eintrag" href="../impressum/">Impressum</a>
+        </nav>
+      </div>
+    </div>
+
+    <a class="marke" href="../start/">
+      <img src="../bilder/DriveSafe-Logo.png" alt="Logo DriveSafe Fahrschule">
+      <span class="marke-text">DriveSafe Fahrschule</span>
+    </a>
+
+    <nav class="hauptnav" aria-label="Hauptnavigation">
+      <a class="nav-link" href="../start/">Start</a>
+      <a class="nav-link" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+      <a class="nav-link" href="../preise/">Preise & Pakete</a>
+      <a class="nav-link" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+      <a class="nav-link" href="../pruefung/">Prüfungsinfos</a>
+      <a class="nav-link" href="../kontakt/">Kontakt</a>
+      <a class="nav-link" href="../impressum/">Impressum</a>
+    </nav>
+
+    <div class="kopf-rechts">
+      <a class="cta-anmelden" href="../kurse-anmeldung/">Anmelden</a>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+
+    <header class="intro">
+      <p class="kicker">Transparente Preise</p>
+      <h1>Wähle dein Paket – der Paketname wird bei der Anmeldung automatisch im Feld „Bemerkung“ eingetragen.</h1>
+    </header>
+
+    <div class="filter" role="tablist" aria-label="Pakete filtern">
+      <button class="fbtn aktiv" role="tab" aria-selected="true" data-fil="all">Alle</button>
+      <button class="fbtn" role="tab" aria-selected="false" data-fil="B">Auto (B)</button>
+      <button class="fbtn" role="tab" aria-selected="false" data-fil="MOTO">Motorrad (A1/A2/A)</button>
+      <button class="fbtn" role="tab" aria-selected="false" data-fil="VKU">VKU</button>
+    </div>
+
+    <section class="preise-grid" id="preise" aria-label="Pakete">
+      <article class="preis-card" data-cat="B" data-paket="Einzellektion">
+        <span class="badge">1x</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Fahrschulauto – Einzellektion">
+        </figure>
+        <h3>Einzellektion</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">97.-</span></div>
+        <p class="sub">pro Lektion<br>(Schalt & Automat)</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=Einzellektion">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="B" data-paket="5er Abo (Aktionspreis)">
+        <span class="badge">5x</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Fahrschulauto – 5er Abo">
+        </figure>
+        <h3>5er Abo <small>Aktionspreis</small></h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">59.-</span><span class="stern">*</span></div>
+        <div class="altpreis">CHF 94.-</div>
+        <p class="sub">pro Lektion<br>(Schalt & Automat)</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=5er%20Abo%20(Aktionspreis)">Jetzt anmelden</a>
+        <p class="hint">* Gilt für die ersten 5 Lektionen, danach regulärer Preis.</p>
+      </article>
+
+      <article class="preis-card" data-cat="B" data-paket="10er Abo">
+        <span class="badge">10x</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Fahrschulauto – 10er Abo">
+        </figure>
+        <h3>10er Abo</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">89.-</span></div>
+        <p class="sub">pro Lektion<br>(Schalt & Automat)</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=10er%20Abo">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="VKU" data-paket="VKU (2 Abende)">
+        <span class="badge">VKU</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Verkehrskunde-Unterricht">
+        </figure>
+        <h3>VKU (2 Abende)</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">180.-</span></div>
+        <p class="sub">fester Kurs • Bern & Zürich</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=VKU%20(2%20Abende)">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="B" data-paket="Probelektion">
+        <span class="badge">Probe</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Probelektion Auto">
+        </figure>
+        <h3>Probelektion</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">79.-</span></div>
+        <p class="sub">45 Minuten zum Kennenlernen</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=Probelektion">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="B" data-paket="Intensivpaket 10×45">
+        <span class="badge">Intensiv</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Intensivpaket Auto">
+        </figure>
+        <h3>Intensivpaket</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">890.-</span></div>
+        <p class="sub">10×45 Min • priorisierte Termine</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=Intensivpaket%2010%C3%9745">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="MOTO" data-paket="Grundkurs A1 – Teil 1">
+        <span class="badge">A1</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-7.png" alt="Grundkurs A1 Motorrad">
+        </figure>
+        <h3>Grundkurs A1</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">180.-</span></div>
+        <p class="sub">Teil 1 • 4h</p>
+        <a class="button" href="../kurse-anmeldung/?cat=A1&paket=Grundkurs%20A1%20%E2%80%93%20Teil%201">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="MOTO" data-paket="Grundkurs A2 – Teil 1">
+        <span class="badge">A2</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-8.png" alt="Grundkurs A2 Motorrad">
+        </figure>
+        <h3>Grundkurs A2</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">190.-</span></div>
+        <p class="sub">Teil 1 • 4h</p>
+        <a class="button" href="../kurse-anmeldung/?cat=A2&paket=Grundkurs%20A2%20%E2%80%93%20Teil%201">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="MOTO" data-paket="Aufbaukurs A">
+        <span class="badge">A</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-9.png" alt="Aufbaukurs A Motorrad">
+        </figure>
+        <h3>Aufbaukurs A</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">240.-</span></div>
+        <p class="sub">6h • Gruppenfahrt</p>
+        <a class="button" href="../kurse-anmeldung/?cat=A&paket=Aufbaukurs%20A">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="B" data-paket="Prüfungsvorbereitung">
+        <span class="badge">Prüfung</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Prüfungsvorbereitung">
+        </figure>
+        <h3>Prüfungsvorbereitung</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">119.-</span></div>
+        <p class="sub">Speziallektion inkl. Checkliste</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=Pr%C3%BCfungsvorbereitung">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="B" data-paket="Taxi – Kontrollfahrt">
+        <span class="badge">Taxi</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Taxi / CZV – Kontrollfahrt">
+        </figure>
+        <h3>Taxi – Kontrollfahrt</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">129.-</span></div>
+        <p class="sub">1×60 Min • inkl. Protokoll</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=Taxi%20%E2%80%93%20Kontrollfahrt">Jetzt anmelden</a>
+      </article>
+
+      <article class="preis-card" data-cat="B" data-paket="Kombi: 5× + VKU">
+        <span class="badge">Spar</span>
+        <figure class="img">
+          <img loading="lazy" src="../assets/img/packetbild-1.png" alt="Kombi-Paket Auto + VKU">
+        </figure>
+        <h3>Kombi: 5× + VKU</h3>
+        <div class="preis"><span class="curr">CHF</span> <span class="val">1’050.-</span></div>
+        <p class="sub">5×45 Min + VKU</p>
+        <a class="button" href="../kurse-anmeldung/?cat=B&paket=Kombi%3A%205%C3%97%20%2B%20VKU">Jetzt anmelden</a>
+      </article>
+    </section>
+
+    <section class="preis-tabelle-wrap" aria-label="Vergleichstabelle">
+      <div class="table-scroll">
+        <table class="preis-tabelle">
+          <caption>Leistungen im Vergleich</caption>
+          <thead>
+            <tr>
+              <th scope="col">Leistung</th>
+              <th scope="col">Auto (B)</th>
+              <th scope="col">Moto (A1/A2/A)</th>
+              <th scope="col">VKU</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Einzellektion</th>
+              <td>CHF 97.– / 45 Min</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">5er Abo (Aktion)</th>
+              <td>CHF 59.– / Lektion*</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">10er Abo</th>
+              <td>CHF 89.– / Lektion</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">Intensivpaket</th>
+              <td>CHF 890.– (10×45)</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">Grundkurs Teil 1</th>
+              <td>—</td>
+              <td>A1: CHF 180.– / A2: CHF 190.–</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">Aufbaukurs A</th>
+              <td>—</td>
+              <td>A: CHF 240.–</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">VKU (2 Abende)</th>
+              <td>—</td>
+              <td>—</td>
+              <td>CHF 180.–</td>
+            </tr>
+            <tr>
+              <th scope="row">Prüfungsvorbereitung</th>
+              <td>CHF 119.–</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="t-hinweis">* Aktionspreis gilt nur für die ersten 5 Lektionen, danach regulärer Preis.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div><strong>DriveSafe Fahrschule</strong><br>Sicher zur Prüfung – A/A1/A2 & B</div>
+    <div><a href="../kurse-anmeldung/">Kurse & Anmeldung</a><br><a href="../preise/">Preise & Pakete</a></div>
+    <div><a href="../fahrzeuge/">Fahrzeuge & Galerie</a><br><a href="../pruefung/">Prüfungsinfos</a></div>
+    <div><a href="../kontakt/">Kontakt</a><br><a href="../impressum/">Impressum</a></div>
+  </div>
+  <small class="container">© 2025 DriveSafe • <a href="../impressum/">Impressum</a></small>
+</footer>
+
+</body>
+</html>

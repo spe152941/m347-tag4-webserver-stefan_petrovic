@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Über mich</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopfzeile">
+    <a class="logo" href="../start/index.html">Startseite</a>
+    <nav class="navigation">
+      <a href="../motorrad/index.html">Motorrad</a>
+      <a href="../auto/index.html">Auto</a>
+      <a class="aktiv" href="../ueber-mich/index.html">Über mich</a>
+    </nav>
+  </header>
+
+  <main class="inhalt">
+    <section class="einstieg">
+      <h1 id="top">Über mich</h1>
+      <p class="text">
+        Ich heisse Stefan und ich liebe Motorradfahren – die Technik, das Gefühl in
+        den Kurven und die Freiheit auf der Strasse. Auf dieser Seite zeige ich dir
+        meine Traum-Motorräder, passend zu meinen Altersstufen, und unten kannst du
+        mir direkt eine Nachricht schreiben.
+      </p>
+    </section>
+
+    <section class="gitter">
+      <article class="karte">
+        <img src="../bilder/r125_2.jpg" alt="Yamaha YZF-R125 (2025)">
+        <h4>Yamaha YZF-R125 (2025)</h4>
+        <p class="klein">Alter: <strong>16–17</strong> (jetzt)</p>
+        <ul class="daten">
+          <li><strong>PS:</strong> ~15</li>
+          <li><strong>Gewicht:</strong> ~144 kg</li>
+          <li><strong>Klasse:</strong> 125er</li>
+        </ul>
+        <a class="schaltflaeche" href="https://de.wikipedia.org/wiki/Yamaha_YZF-R125" target="_blank" rel="noopener">Mehr Infos</a>
+      </article>
+
+      <article class="karte">
+        <img src="../bilder/r6rj15.jpg" alt="Yamaha R6 RJ15 (2015)">
+        <h4>Yamaha R6 RJ15 (2015)</h4>
+        <p class="klein">Alter: <strong>18–20</strong></p>
+        <ul class="daten">
+          <li><strong>PS:</strong> ~118</li>
+          <li><strong>Gewicht:</strong> ~189 kg</li>
+          <li><strong>Klasse:</strong> Supersport</li>
+        </ul>
+        <a class="schaltflaeche" href="https://de.wikipedia.org/wiki/Yamaha_YZF-R6" target="_blank" rel="noopener">Mehr Infos</a>
+      </article>
+
+      <article class="karte">
+        <img src="../bilder/s1krr.jpg" alt="BMW S1000RR (2015)">
+        <h4>BMW S1000RR (2015)</h4>
+        <p class="klein">Alter: <strong>20+</strong></p>
+        <ul class="daten">
+          <li><strong>PS:</strong> ~199</li>
+          <li><strong>Gewicht:</strong> ~204 kg</li>
+          <li><strong>Klasse:</strong> Supersport</li>
+        </ul>
+        <a class="schaltflaeche" href="https://de.wikipedia.org/wiki/BMW_S_1000_RR" target="_blank" rel="noopener">Mehr Infos</a>
+      </article>
+    </section>
+
+    <aside class="hinweis">
+      <h3>Kurzinfo</h3>
+      <p>Die angegebenen Werte (PS/Gewicht) sind gerundet und können je nach Version abweichen.</p>
+    </aside>
+
+    <article class="kasten">
+      <h2>Kontakt</h2>
+      <form class="formular" action="#" method="post">
+        <div class="feld">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Dein Name" required>
+        </div>
+        <div class="feld">
+          <label for="email">E-Mail</label>
+          <input id="email" name="email" type="email" placeholder="deine@mail.ch" required>
+        </div>
+        <div class="feld">
+          <label for="thema">Thema</label>
+          <select id="thema" name="thema">
+            <option>Allgemein</option>
+            <option>Motorrad</option>
+            <option>Auto</option>
+          </select>
+        </div>
+        <div class="feld">
+          <label for="msg">Nachricht</label>
+          <textarea id="msg" name="msg" rows="5" placeholder="Deine Nachricht..."></textarea>
+        </div>
+        <div class="aktionen">
+          <button class="schaltflaeche" type="submit">Absenden</button>
+          <button class="schaltflaeche schaltflaeche-hell" type="reset">Zurücksetzen</button>
+        </div>
+      </form>
+      <p class="hinweis-text">Hinweis: Das Formular ist eine Demo (kein echter Versand).</p>
+    </article>
+
+    <p class="weiter">
+      <a class="schaltflaeche" href="../start/index.html">Zur Startseite</a>
+    </p>
+  </main>
+
+  <footer class="fusszeile">
+    <p>Erstellt von Stefan, Klasse INF2024N, für Modul 293 • <a href="#top">Nach oben</a></p>
+  </footer>
+</body>
+</html>

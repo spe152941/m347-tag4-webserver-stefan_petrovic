@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fahrzeuge & Galerie – DriveSafe</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <script defer src="../assets/js/nav.js"></script>
+
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+
+<header class="kopfzeile" role="banner">
+  <div class="container kopf-inhalt">
+
+    <div class="kopf-links">
+      <button class="menue-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="hauptmenue" data-menue-btn>☰ Menü</button>
+      <div class="dropdown" data-dropdown id="hauptmenue" role="menu" aria-label="Hauptmenü">
+        <nav class="dropdown-panel">
+          <a class="dropdown-eintrag" href="../start/">Start</a>
+          <a class="dropdown-eintrag" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+          <a class="dropdown-eintrag" href="../preise/">Preise & Pakete</a>
+          <a class="dropdown-eintrag" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+          <a class="dropdown-eintrag" href="../pruefung/">Prüfungsinfos</a>
+          <a class="dropdown-eintrag" href="../kontakt/">Kontakt</a>
+          <a class="dropdown-eintrag" href="../impressum/">Impressum</a>
+        </nav>
+      </div>
+    </div>
+
+    <a class="marke" href="../start/">
+      <img src="../bilder/DriveSafe-Logo.png" alt="Logo DriveSafe Fahrschule">
+      <span class="marke-text">DriveSafe Fahrschule</span>
+    </a>
+
+    <nav class="hauptnav" aria-label="Hauptnavigation">
+      <a class="nav-link" href="../start/">Start</a>
+      <a class="nav-link" href="../kurse-anmeldung/">Kurse & Anmeldung</a>
+      <a class="nav-link" href="../preise/">Preise & Pakete</a>
+      <a class="nav-link" href="../fahrzeuge/">Fahrzeuge & Galerie</a>
+      <a class="nav-link" href="../pruefung/">Prüfungsinfos</a>
+      <a class="nav-link" href="../kontakt/">Kontakt</a>
+      <a class="nav-link" href="../impressum/">Impressum</a>
+    </nav>
+
+    <div class="kopf-rechts">
+      <a class="cta-anmelden" href="../kurse-anmeldung/">Anmelden</a>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+
+    <header class="intro">
+      <p class="kicker">Unsere Flotte</p>
+      <h1>Wähle dein Fahrzeug – der Fahrzeugname wird bei der Anmeldung automatisch im Feld „Bemerkung“ eingetragen.</h1>
+      <p class="lead">Lerne auf modernen Autos und Motorrädern. Filtere nach Kategorie (A1/A2/A/B) oder stöbere einfach.</p>
+    </header>
+
+    <div class="filter">
+      <button class="fbtn aktiv" data-fil="all">Alle</button>
+      <button class="fbtn" data-fil="B">Autos (B)</button>
+      <button class="fbtn" data-fil="A1">A1</button>
+      <button class="fbtn" data-fil="A2">A2</button>
+      <button class="fbtn" data-fil="A">A</button>
+    </div>
+
+    <section class="fleet-grid" id="fleet">
+      <article class="veh-card" data-cat="B">
+        <span class="tag">B</span>
+        <div class="veh-media">
+          <img src="../assets/img/fahrzeug-bmw-320d-g20.jpg" alt="BMW 320d G20 – Fahrschulauto" loading="lazy">
+        </div>
+        <h3>BMW 320d G20</h3>
+        <p class="sub">Marke: BMW • Modell: 320d (G20)</p>
+        <dl class="specs">
+          <div><dt>Leistung</dt><dd>190 PS (140 kW)</dd></div>
+          <div><dt>Antrieb</dt><dd>Heck • 8-Gang Automatik</dd></div>
+          <div><dt>Baujahr</dt><dd>2022</dd></div>
+          <div><dt>Assistenz</dt><dd>Parksensoren, 360°-Kamera, ACC</dd></div>
+        </dl>
+        <a class="button" href="../kurse-anmeldung/?cat=B&fahrzeug=BMW%20320d%20G20">Damit lernen</a>
+      </article>
+
+      <article class="veh-card" data-cat="B">
+        <span class="tag">B</span>
+        <div class="veh-media">
+          <img src="../assets/img/fahrzeug-audi-a1.jpg" alt="Audi A1 – Fahrschulauto" loading="lazy">
+        </div>
+        <h3>Audi A1</h3>
+        <p class="sub">Marke: Audi • Modell: A1</p>
+        <dl class="specs">
+          <div><dt>Leistung</dt><dd>110 PS (81 kW)</dd></div>
+          <div><dt>Antrieb</dt><dd>Front • Schaltgetriebe</dd></div>
+          <div><dt>Baujahr</dt><dd>2021</dd></div>
+          <div><dt>Assistenz</dt><dd>Lane Assist, City-Notbremse</dd></div>
+        </dl>
+        <a class="button" href="../kurse-anmeldung/?cat=B&fahrzeug=Audi%20A1">Damit lernen</a>
+      </article>
+
+      <article class="veh-card" data-cat="B">
+        <span class="tag">B</span>
+        <div class="veh-media">
+          <img src="../assets/img/fahrzeug-mercedes-eqe.jpg" alt="Mercedes EQE – Fahrschulauto" loading="lazy">
+        </div>
+        <h3>Mercedes EQE</h3>
+        <p class="sub">Marke: Mercedes-Benz • Modell: EQE (elektrisch)</p>
+        <dl class="specs">
+          <div><dt>Leistung</dt><dd>292 PS (215 kW)</dd></div>
+          <div><dt>Antrieb</dt><dd>Heck • 1-Gang (EV)</dd></div>
+          <div><dt>Baujahr</dt><dd>2023</dd></div>
+          <div><dt>Assistenz</dt><dd>Distronic, Park-Pilot</dd></div>
+        </dl>
+        <a class="button" href="../kurse-anmeldung/?cat=B&fahrzeug=Mercedes%20EQE">Damit lernen</a>
+      </article>
+
+      <article class="veh-card" data-cat="A1">
+        <span class="tag">A1</span>
+        <div class="veh-media">
+          <img src="../assets/img/motorrad-kawasaki-z125.jpg" alt="Kawasaki Z125 – Motorrad A1" loading="lazy">
+        </div>
+        <h3>Kawasaki Z125</h3>
+        <p class="sub">Marke: Kawasaki • Modell: Z125</p>
+        <dl class="specs">
+          <div><dt>Leistung</dt><dd>15 PS (11 kW)</dd></div>
+          <div><dt>Hubraum</dt><dd>125 cm³</dd></div>
+          <div><dt>Getriebe</dt><dd>6-Gang</dd></div>
+          <div><dt>ABS</dt><dd>Ja</dd></div>
+        </dl>
+        <a class="button" href="../kurse-anmeldung/?cat=A1&fahrzeug=Kawasaki%20Z125">Damit lernen</a>
+      </article>
+
+      <article class="veh-card" data-cat="A2">
+        <span class="tag">A2</span>
+        <div class="veh-media">
+          <img src="../assets/img/motorrad-yamaha-mt07.jpg" alt="Yamaha MT-07 – Motorrad A2" loading="lazy">
+        </div>
+        <h3>Yamaha MT-07</h3>
+        <p class="sub">Marke: Yamaha • Modell: MT-07</p>
+        <dl class="specs">
+          <div><dt>Leistung</dt><dd>48 PS (35 kW) gedrosselt</dd></div>
+          <div><dt>Hubraum</dt><dd>689 cm³</dd></div>
+          <div><dt>Getriebe</dt><dd>6-Gang</dd></div>
+          <div><dt>ABS</dt><dd>Ja</dd></div>
+        </dl>
+        <a class="button" href="../kurse-anmeldung/?cat=A2&fahrzeug=Yamaha%20MT-07">Damit lernen</a>
+      </article>
+
+      <article class="veh-card" data-cat="A">
+        <span class="tag">A</span>
+        <div class="veh-media">
+          <img src="../assets/img/motorrad-yamaha-r6.jpg" alt="Yamaha R6 – Motorrad A" loading="lazy">
+        </div>
+        <h3>Yamaha R6</h3>
+        <p class="sub">Marke: Yamaha • Modell: R6</p>
+        <dl class="specs">
+          <div><dt>Leistung</dt><dd>118 PS (87 kW)</dd></div>
+          <div><dt>Hubraum</dt><dd>599 cm³</dd></div>
+          <div><dt>Getriebe</dt><dd>6-Gang</dd></div>
+          <div><dt>ABS</dt><dd>Ja</dd></div>
+        </dl>
+        <a class="button" href="../kurse-anmeldung/?cat=A&fahrzeug=Yamaha%20R6">Damit lernen</a>
+      </article>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div><strong>DriveSafe Fahrschule</strong><br>Sicher zur Prüfung – A/A1/A2 & B</div>
+    <div><a href="../kurse-anmeldung/">Kurse & Anmeldung</a><br><a href="../preise/">Preise & Pakete</a></div>
+    <div><a href="../fahrzeuge/">Fahrzeuge & Galerie</a><br><a href="../pruefung/">Prüfungsinfos</a></div>
+    <div><a href="../kontakt/">Kontakt</a><br><a href="../impressum/">Impressum</a></div>
+  </div>
+  <small class="container">© 2025 DriveSafe • <a href="../impressum/">Impressum</a></small>
+</footer>
+
+</body>
+</html>

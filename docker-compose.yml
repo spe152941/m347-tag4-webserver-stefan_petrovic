@@ -1,0 +1,11 @@
+services:
+  web:
+    image: ghcr.io/spe152941/m347-tag4-webserver-stefan-petrovic:1.0
+    container_name: m347_tag4_web
+    ports:
+      - "8088:80"
+    volumes:
+      - webdata:/usr/share/nginx/html
+
+volumes:
+  webdata:
